@@ -15,3 +15,10 @@ Security governance, risk and compliance documentation projects by Samuel Taiwo 
 - Information security policy
 - Data protection impact assessment (NDPA)
 - ISO 27001 gap analysis
+
+### 2. Information Security Policy
+- **File:** [information-security-policy.pdf](information-security-policy.pdf)
+- **What it covers:** passwords, devices, phishing, customer data, incidents and backups.
+- **Linked to:** the risks in my risk register.
+- **Frameworks referenced:** ISO 27001, NDPA 2023.
+- **What I learned:** There are sturcture to infrmation security policy, and for your organization to avoid risk, you mostly have to apply all these.
