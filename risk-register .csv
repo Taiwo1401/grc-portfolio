@@ -1,0 +1,9 @@
+ID,Asset,Threat,Likelihood (1-5),Impact (1-5),Risk Score,Rating,Control,Owner
+R1,Customer database,Data breach through weak access control,3,5,15,High,Role-based access and quarterly access review,IT Manager
+R2,Staff email,Phishing attack,5,4,20,High,Phishing awareness training and email filtering,Security Officer
+R3,Staff laptops,Loss or theft,4,3,12,Medium,Full-disk encryption and remote wipe,IT Manager
+R4,User accounts,Weak or reused passwords,5,4,20,High,Password policy and multi-factor authentication,IT Manager
+R5,Mobile payment app,Unpatched vulnerability,3,5,15,High,Monthly patching and annual penetration test,Dev Lead
+R6,Cloud storage,Misconfigured sharing settings,3,4,12,Medium,Configuration review and least-privilege sharing,IT Manager
+R7,Office network,Unauthorised access via open Wi-Fi,3,3,9,Medium,Separate guest Wi-Fi and WPA3,IT Manager
+R8,Backups,Ransomware with no recoverable backup,2,5,10,Medium,Offline backups and quarterly restore test,IT Manager
